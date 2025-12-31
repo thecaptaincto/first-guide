@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eaf5ea;
+  text-align: center;
+  margin: 0;
+}
+
+header {
+  background-color: #2f6f3e;
+  color: white;
+  padding: 20px;
+}
+
+.shop {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px;
+}
+
+.plant {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.price {
+  font-weight: bold;
+  color: #2f6f3e;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3e8e41;
+}
+
+.cart-section {
+  margin-bottom: 40px;
+}
